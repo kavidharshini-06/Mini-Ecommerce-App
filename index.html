@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase | Mini E-Commerce</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">ShopEase<span>.</span></div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#products">Products</a>
+            <a href="#cart">My Cart</a>
+        </nav>
+
+        <a href="#cart" class="cart-link">
+            🛒 Cart <span id="cart-count">0</span>
+        </a>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="tagline">WELCOME TO SHOPEASE</p>
+            <h1>Discover Products<br>You'll Love.</h1>
+            <p>
+                Find your favourite products at affordable prices.
+                Shop smarter and enjoy a simple shopping experience.
+            </p>
+            <a href="#products" class="shop-btn">Shop Now</a>
+        </div>
+    </section>
+
+    <main>
+        <section class="products-section" id="products">
+            <div class="section-heading">
+                <p>OUR COLLECTION</p>
+                <h2>Explore Products</h2>
+                <span>Choose your favourite products and add them to your cart.</span>
+            </div>
+
+            <div id="product-list" class="product-grid"></div>
+        </section>
+
+        <section class="cart-section" id="cart">
+            <div class="section-heading">
+                <p>YOUR SELECTION</p>
+                <h2>Shopping Cart</h2>
+            </div>
+
+            <div id="cart-items"></div>
+
+            <div id="cart-summary" class="cart-summary">
+                <h3>Order Summary</h3>
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <span id="subtotal">₹0.00</span>
+                </div>
+                <div class="summary-row">
+                    <span>Delivery</span>
+                    <span id="delivery">₹0.00</span>
+                </div>
+                <div class="summary-row grand-total">
+                    <span>Grand Total</span>
+                    <span id="total">₹0.00</span>
+                </div>
+
+                <button id="checkout-btn" class="checkout-btn">
+                    Proceed to Checkout
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <dialog id="checkout-modal">
+        <div class="modal-content">
+            <button id="close-modal" class="close-btn">&times;</button>
+            <div class="success-icon">✓</div>
+            <h2>Order Preview</h2>
+            <p class="demo-label">DEMO CHECKOUT - NO PAYMENT REQUIRED</p>
+            <div id="order-details"></div>
+            <div class="modal-total">
+                <span>Final Amount</span>
+                <strong id="modal-total">₹0.00</strong>
+            </div>
+            <button id="confirm-btn" class="checkout-btn">
+                Finish Demo
+            </button>
+        </div>
+    </dialog>
+
+    <footer>
+        <h3>ShopEase.</h3>
+        <p>Simple Shopping. Better Experience.</p>
+        <p>© 2026 ShopEase. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
